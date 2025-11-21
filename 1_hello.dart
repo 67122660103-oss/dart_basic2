@@ -9,5 +9,5 @@ void main(List<String> args) {
   // การ print แบบต่อข้อมความ
   print('I lean '+' dart programming');
   print("My name is prakadkeait\n i'm a devloper");
-  print ('''how to lern dart''')
+  print ('''how to lern dart''');
 }
