@@ -1,4 +1,4 @@
-void main(List<String> args) {
+void main() {
   print('Hello dart programing');
   // การเขียน comment
   /*
