@@ -1,8 +1,8 @@
 void main(List<String> args) {
-  int count = 1;
+  int count = 5;
   while (count <= 10) {
     print('Line $count');
-    if (count == 5) {
+    if (count == 10) {
       break;
     }
    count++;
